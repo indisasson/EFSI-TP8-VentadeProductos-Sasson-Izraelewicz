@@ -1,13 +1,15 @@
 .qs-container {
-  max-width: 900px;
-  margin: 2rem auto 4rem;
-  padding: 3rem 2rem;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 4rem 3rem;
   background: rgba(30, 30, 30, 0.9);
   border-radius: 15px;
   box-shadow: 0 0 30px rgba(0, 255, 208, 0.3);
   color: #ccc;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   text-align: left;
+  box-sizing: border-box;
 }
 
 .qs-container h1,
@@ -90,8 +92,8 @@
 /* Responsive */
 @media (max-width: 768px) {
   .qs-container {
-    padding: 2rem 1rem;
-    margin: 1rem;
+    padding: 2rem 1.5rem;
+    margin: 0;
   }
   .qs-container h1 {
     font-size: 2.4rem;

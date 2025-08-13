@@ -9,10 +9,22 @@ import Productos from "./Pages/Productos.jsx";
 import ProductoDetalle from "./Pages/ProductoDetalle.jsx";
 import Contacto from "./Pages/Contacto.jsx";
 import Carrito from "./Pages/Carrito.jsx";
+import { cargarCarrito, guardarCarrito } from "./utils/carritoUtils";
 
 function App() {
   const [categorias, setCategorias] = useState([]);
   const [carrito, setCarrito] = useState([]);
+
+  // Cargar carrito desde localStorage al iniciar la aplicación
+  useEffect(() => {
+    const carritoInicial = cargarCarrito();
+    setCarrito(carritoInicial);
+  }, []);
+
+  // Guardar carrito en localStorage cada vez que cambie
+  useEffect(() => {
+    guardarCarrito(carrito);
+  }, [carrito]);
 
   useEffect(() => {
     axios
@@ -20,6 +32,7 @@ function App() {
       .then((res) => setCategorias(res.data))
       .catch((err) => console.error(err));
   }, []);
+
   console.log("Categorías:", categorias);
   return (
     <HashRouter>
