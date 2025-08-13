@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://indisasson.github.io/EFSI-TP8-VentadeProductos-Sasson-Izraelewicz",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
